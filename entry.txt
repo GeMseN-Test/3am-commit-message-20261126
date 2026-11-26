@@ -1,0 +1,1 @@
+fix: 47 console.logs later, the bug was a missing await. i have seen things no linter should ever see
